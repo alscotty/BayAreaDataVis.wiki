@@ -11,7 +11,7 @@
 - a production README
 
 ### Wireframes: 
-![]()
+![](wireframe.png)
 
 ### Architecture and Technologies: 
 This project will be implemented with the following technologies: 
