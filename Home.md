@@ -11,7 +11,7 @@
 - a production README
 
 ### Wireframes: 
-![](wireframe.png)
+<img src='wireframe.png' alt='wireframe image'/>
 
 ### Architecture and Technologies: 
 This project will be implemented with the following technologies: 
@@ -22,13 +22,13 @@ File structure:
 - map.js renders map, handles logic, and renders to the DOM
 
 ### Implementation Timeline: 
-Day 1: 
+#### Day 1: 
 - Set up all needed node modules, webpack, index.html 
 - get map functionality setup 
 - begin data vis. 
-Day 2: 
+#### Day 2: 
 - continue data visualization 
 - add graphs, etc. 
-Day 3: 
+#### Day 3: 
 - host to heroku, debug any outstanding issues 
 - more time on css and design
